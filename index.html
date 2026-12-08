@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Андрей — сайты для кофеен и малого бизнеса от 5 000 ₽</title>
+<meta name="description" content="Делаю сайты-визитки и лендинги для кофеен, кафе и малого бизнеса. Братск, работаю удалённо по всей России. Сайт-визитка от 5 000 ₽.">
+<meta name="theme-color" content="#1A1613">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Андрей — сайты для кофеен и малого бизнеса">
+<meta property="og:description" content="Сайт-визитка от 5 000 ₽. Братск, работаю удалённо по всей России.">
+<meta property="og:image" content="https://zykinnn.github.io/zykinnn-vizitka/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/kos-desk-1.webp" imagesrcset="img/kos-desk-1-sm.webp 720w, img/kos-desk-1.webp 1280w" imagesizes="(max-width: 900px) 90vw, 560px">
+<style>
+@font-face{font-family:'Manrope';font-weight:400;font-display:swap;src:url(fonts/manrope-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Manrope';font-weight:400;font-display:swap;src:url(fonts/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Manrope';font-weight:400;font-display:swap;src:url(fonts/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Manrope';font-weight:500;font-display:swap;src:url(fonts/manrope-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Manrope';font-weight:500;font-display:swap;src:url(fonts/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Manrope';font-weight:500;font-display:swap;src:url(fonts/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Manrope';font-weight:700;font-display:swap;src:url(fonts/manrope-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Manrope';font-weight:700;font-display:swap;src:url(fonts/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Manrope';font-weight:700;font-display:swap;src:url(fonts/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';font-weight:500;font-display:swap;src:url(fonts/unbounded-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Unbounded';font-weight:500;font-display:swap;src:url(fonts/unbounded-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Unbounded';font-weight:500;font-display:swap;src:url(fonts/unbounded-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';font-weight:700;font-display:swap;src:url(fonts/unbounded-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Unbounded';font-weight:700;font-display:swap;src:url(fonts/unbounded-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Unbounded';font-weight:700;font-display:swap;src:url(fonts/unbounded-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{
+  --bg:#1A1613;      /* тёплый графит */
+  --fg:#F3EADC;      /* крем */
+  --accent:#C9864F;  /* медь */
+  --muted:rgba(243,234,220,.72);
+  --line:rgba(243,234,220,.14);
+  --card:rgba(243,234,220,.045);
+  --r:18px;
+  --pad:clamp(16px,4vw,40px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.55 Manrope,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--fg);color:var(--bg);padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px/1 Manrope,sans-serif;text-decoration:none;border:1.5px solid transparent;transition:transform .25s var(--ease),opacity .25s;white-space:nowrap}
+.btn-acc{background:var(--accent);color:var(--bg)}
+.btn-out{border-color:var(--line);color:var(--fg)}
+.btn-sm{min-height:44px;padding:0 16px;font-size:15px}
+@media (hover:hover){.btn:hover{transform:translateY(-2px)}.btn-out:hover{border-color:var(--fg)}}
+
+/* шапка */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(26,22,19,.96);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:700 17px/1 Unbounded,sans-serif;text-decoration:none;min-height:44px}
+.logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--bg);font-size:16px}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{padding:12px 14px;text-decoration:none;color:var(--muted);font-weight:500;border-radius:10px;transition:color .2s}
+.nav a:hover{color:var(--fg)}
+.hdr-cta{display:flex;gap:8px}
+@media (max-width:900px){.nav{display:none}.hdr-cta{margin-left:auto}.hdr-cta .wa-link{display:none}}
+@media (max-width:420px){.hdr-cta .btn span{display:none}.hdr-cta .btn{width:44px;padding:0}}
+
+/* плавающая кнопка на телефоне */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:none;width:58px;height:58px;border-radius:50%;background:var(--accent);color:var(--bg);place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .3s var(--ease),opacity .3s}
+.fab svg.i{width:26px;height:26px}
+.fab.hide{transform:translateY(90px);opacity:0;pointer-events:none}
+@media (max-width:900px){.fab{display:grid}}
+
+/* первый экран */
+.hero{padding:clamp(40px,8vw,96px) 0 clamp(48px,8vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,64px);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:500;color:var(--muted)}
+.dot{position:relative;width:8px;height:8px;border-radius:50%;background:#7FBF7A}
+.dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#7FBF7A;animation:ping 2.4s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.6}70%,100%{transform:scale(3);opacity:0}}
+.hero h1{font-size:clamp(34px,4.6vw,58px);margin:22px 0 18px}
+.hero h1 .acc{color:var(--accent)}
+.hero h1 .w{display:inline-block}
+.js .hero h1 .w{opacity:0;transform:translateY(.45em);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .hero h1.in .w{opacity:1;transform:none}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:30em}
+.geo{display:flex;align-items:center;gap:8px;margin-top:14px;font-weight:500}
+.geo svg.i{width:18px;height:18px;color:var(--accent)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* мокап */
+.mock{position:relative;padding:0 6% 9% 0}
+.laptop{border-radius:14px 14px 4px 4px;background:#0d0b0a;padding:10px 10px 0;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.laptop img{border-radius:6px 6px 0 0;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.laptop::after{content:"";display:block;height:12px;margin:0 -10px;border-radius:0 0 4px 4px;background:linear-gradient(#2a2420,#14110f)}
+.base{height:10px;margin:0 -5%;border-radius:0 0 14px 14px;background:#2a2420;border:1px solid var(--line);border-top:0}
+.phone{position:absolute;right:0;bottom:0;width:27%;border-radius:22px;background:#0d0b0a;padding:7px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.phone img{border-radius:16px;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top}
+
+/* бегущая строка */
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;user-select:none}
+.marq-track{display:flex;width:max-content;animation:marq 28s linear infinite;will-change:transform}
+.marq.off .marq-track{animation-play-state:paused}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.marq-track span{display:flex;align-items:center;gap:28px;padding-right:28px;font:500 clamp(18px,2.4vw,26px)/1 Unbounded,sans-serif;white-space:nowrap}
+.marq-track i{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* секции */
+.sec{padding:clamp(64px,10vw,120px) 0}
+.sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-h h2{font-size:clamp(28px,4vw,46px)}
+.sec-h p{color:var(--muted);max-width:28em}
+.kick{display:block;font:500 14px/1 Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+
+/* работы */
+.work{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,48px);padding:clamp(18px,2.5vw,28px);border:1px solid var(--line);border-radius:calc(var(--r) + 6px);background:var(--card)}
+.shots{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;align-content:start}
+.shots figure{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0d0b0a;transition:transform .45s var(--ease)}
+.shots .d1{grid-column:1/-1}
+.shots .d{grid-column:span 3}
+.shots .m{grid-column:span 2}
+.shots img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shots .m img{aspect-ratio:390/600}
+@media (hover:hover){.work:hover .d1{transform:translateY(-4px) rotate(-.4deg)}.shots figure:hover{transform:translateY(-6px) rotate(.6deg)}}
+.work-body{display:flex;flex-direction:column;gap:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:6px 12px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--muted)}
+.tag.ex{border-color:var(--accent);color:var(--accent)}
+.work-body h3{font-size:clamp(22px,2.6vw,30px)}
+.work-body dl{display:grid;gap:14px}
+.work-body dt{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
+.work-body dd{color:var(--muted)}
+.work-body .btn{align-self:flex-start;margin-top:auto}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:16px}
+.slot{display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:220px;padding:28px;border:1.5px dashed var(--line);border-radius:calc(var(--r) + 6px)}
+.slot h3{font-size:20px}
+.slot p{color:var(--muted);margin-top:8px}
+.slot .btn{align-self:flex-start}
+
+/* услуги */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:20px;padding:clamp(24px,3vw,36px);border:1px solid var(--line);border-radius:calc(var(--r) + 6px);background:var(--card);transition:transform .45s var(--ease),border-color .3s}
+@media (hover:hover){.card:hover{transform:translateY(-6px);border-color:rgba(201,134,79,.55)}}
+.card h3{font-size:clamp(21px,2.4vw,26px)}
+.price{font:700 clamp(30px,3.6vw,42px)/1 Unbounded,sans-serif;color:var(--accent)}
+.price small{font:500 17px/1 Manrope,sans-serif;color:var(--muted);margin-right:6px}
+.card p.for{color:var(--muted)}
+.card ul{list-style:none;padding:0;display:grid;gap:12px}
+.card li{display:flex;gap:12px;align-items:flex-start}
+.card li svg.i{color:var(--accent);margin-top:2px}
+.card .btn{margin-top:auto;align-self:flex-start}
+.note{margin-top:18px;color:var(--muted);font-size:15px}
+
+/* шаги */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s;list-style:none;padding:0}
+.steps li{padding:28px;border-top:2px solid var(--accent);background:var(--card);border-radius:0 0 var(--r) var(--r)}
+.steps .n{font:700 15px/1 Unbounded,sans-serif;color:var(--accent)}
+.steps h3{font-size:clamp(19px,2vw,22px);margin:16px 0 10px}
+.steps p{color:var(--muted)}
+
+/* отзывы (скрыты, пока нет настоящих) */
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.rev blockquote{padding:28px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.rev cite{display:block;margin-top:14px;font-style:normal;color:var(--muted);font-size:15px}
+
+/* финал */
+.final{text-align:center;padding:clamp(72px,11vw,140px) 0;border-top:1px solid var(--line)}
+.final h2{font-size:clamp(32px,6vw,72px);max-width:14em;margin:0 auto}
+.final h2 span{color:var(--accent)}
+.final p{color:var(--muted);margin:18px auto 0;max-width:30em}
+.final .cta-row{justify-content:center}
+.ftr{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--muted);font-size:15px}
+.ftr .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+.ftr nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+.ftr a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;color:var(--fg)}
+@media (min-width:901px){.ftr{padding-bottom:28px}}
+
+/* появление при скролле */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d2{transition-delay:.1s}.js .rv.d3{transition-delay:.2s}
+
+@media (max-width:900px){
+  .hero .wrap,.work{grid-template-columns:1fr}
+  .mock{max-width:560px}
+  .svc,.steps{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv,.js .hero h1 .w{opacity:1!important;transform:none!important}
+  .marq-track{transform:none}
+}
+</style>
+</head>
+<body>
+<!-- ============ НАСТРОЙКИ: контакты в одном месте ============
+  Telegram: ник без @.  WhatsApp: номер только цифрами, например 79991234567.
+  Пока WhatsApp пустой — кнопки WhatsApp на странице скрыты. -->
+<script>
+window.CONTACTS={telegram:"anzaz",whatsapp:"",waText:"Здравствуйте! Хочу обсудить сайт"};
+document.documentElement.classList.add("js");
+</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.6.1 1.9l4.6 1.4 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.5 4.7 3.5c.7.5 1.7.1 1.9-.7l3-15.3c.2-1-.8-1.8-1.9-1.5Z"/><path d="m7.5 14 11-7.5-8.6 8.9"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5 4.8 16A8.6 8.6 0 1 1 8 19.2Z"/><path d="M9 8.6c.2-.6.6-.7 1-.7.3 0 .5.1.6.4l.7 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.3 1.9 2.4 2.4l.5-.5c.2-.2.5-.3.8-.2l1.6.7c.3.1.4.3.4.6 0 .4-.1.8-.7 1-1.2.6-3.2.2-4.9-1.5S8.4 9.8 9 8.6Z"/></symbol>
+  <symbol id="i-arr" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+  <symbol id="i-chk" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</svg>
+
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><b aria-hidden="true">А</b>Андрей</a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#works">Работы</a><a href="#services">Услуги</a><a href="#process">Как работаю</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-out btn-sm tg-link" href="#" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg class="i"><use href="#i-tg"/></svg><span>Telegram</span></a>
+      <a class="btn btn-acc btn-sm wa-link" href="#" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="i"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="badge"><span class="dot" aria-hidden="true"></span>Открыт для новых проектов</span>
+      <h1 id="hero-h">Сайты для кофеен и&nbsp;малого бизнеса — <span class="acc">от&nbsp;5&nbsp;000&nbsp;₽</span></h1>
+      <p class="lead">Делаю сайт, на котором гостю сразу понятно, где вы, что у вас есть и как вам написать.</p>
+      <p class="geo"><svg class="i"><use href="#i-pin"/></svg>Братск · удалённо по России</p>
+      <div class="cta-row">
+        <a class="btn btn-acc tg-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg>Написать в Telegram</a>
+        <a class="btn btn-out wa-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>Написать в WhatsApp</a>
+      </div>
+    </div>
+    <div class="mock" aria-label="Сайт кофейни KOS на ноутбуке и телефоне" role="img">
+      <div class="laptop">
+        <img src="img/kos-desk-1.webp" srcset="img/kos-desk-1-sm.webp 720w, img/kos-desk-1.webp 1280w" sizes="(max-width: 900px) 90vw, 560px" width="1280" height="800" alt="" fetchpriority="high">
+      </div>
+      <div class="base"></div>
+      <div class="phone"><img src="img/kos-mob-1-sm.webp" width="200" height="433" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq">
+  <p class="sr">Для кого: кофейни, кафе, пекарни, салоны, мастера</p>
+  <div class="marq-track" aria-hidden="true">
+    <span>кофейни<i></i>кафе<i></i>пекарни<i></i>салоны<i></i>мастера<i></i></span><span>кофейни<i></i>кафе<i></i>пекарни<i></i>салоны<i></i>мастера<i></i></span><span>кофейни<i></i>кафе<i></i>пекарни<i></i>салоны<i></i>мастера<i></i></span><span>кофейни<i></i>кафе<i></i>пекарни<i></i>салоны<i></i>мастера<i></i></span>
+  </div>
+</div>
+
+<section class="sec" id="works">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div><span class="kick">Работы</span><h2>Что уже сделано</h2></div>
+      <p>Каждую работу можно открыть и потыкать — это живые сайты, а не картинки.</p>
+    </div>
+
+    <!-- Работа 1: KOS. Чтобы пометить работу как учебную, добавьте в .tags: <span class="tag ex">пример</span> -->
+    <article class="work rv">
+      <div class="shots">
+        <figure class="d1"><img src="img/kos-desk-1.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Первый экран сайта KOS на компьютере: заголовок «Завтрак весь день» и кнопка «Выбрать ближайшую»"></figure>
+        <figure class="d"><img src="img/kos-desk-2.webp" width="960" height="600" loading="lazy" decoding="async" alt="Карточки трёх кофеен с адресом, часами и кнопками «Позвонить» и «Построить маршрут»"></figure>
+        <figure class="d"><img src="img/kos-desk-3.webp" width="960" height="600" loading="lazy" decoding="async" alt="Отзывы гостей и меню с ценами"></figure>
+        <figure class="m"><img src="img/kos-mob-1.webp" width="390" height="844" loading="lazy" decoding="async" alt="Сайт KOS на телефоне: первый экран"></figure>
+        <figure class="m"><img src="img/kos-mob-2.webp" width="390" height="844" loading="lazy" decoding="async" alt="Сайт KOS на телефоне: карточка кофейни"></figure>
+        <figure class="m"><img src="img/kos-mob-3.webp" width="390" height="844" loading="lazy" decoding="async" alt="Сайт KOS на телефоне: кнопка «Позвонить»"></figure>
+      </div>
+      <div class="work-body">
+        <div class="tags"><span class="tag">Кофейня</span><span class="tag">Сайт-визитка</span><span class="tag">Санкт-Петербург</span></div>
+        <h3>KOS — сеть из трёх кофеен</h3>
+        <dl>
+          <div><dt>Задача</dt><dd>Одна страница, где гость за пару секунд находит ближайшую из трёх кофеен и звонит или строит маршрут.</dd></div>
+          <div><dt>Что сделано</dt><dd>Карточки кофеен с адресом, часами и кнопками «Позвонить», «Маршрут», «2ГИС». Меню с ценами, фото залов, отзывы гостей с карт. Удобно с телефона.</dd></div>
+        </dl>
+        <a class="btn btn-out" href="https://zykinnn.github.io/kos-kofeynya/" target="_blank" rel="noopener">Открыть сайт<svg class="i"><use href="#i-arr"/></svg></a>
+      </div>
+    </article>
+
+    <div class="slots">
+      <!-- Место под следующую работу. Скопируйте блок <article class="work"> выше и замените картинки, тексты и ссылку. -->
+      <div class="slot rv">
+        <div><h3>Здесь может быть сайт вашего заведения</h3><p>Кофейня, кафе, пекарня, салон или мастер — расскажите о себе, предложу, с чего начать.</p></div>
+        <a class="btn btn-acc tg-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg>Обсудить проект</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div><span class="kick">Услуги</span><h2>Что могу сделать</h2></div>
+      <p>Цена зависит от объёма. Точную назову после короткого разговора — до начала работы.</p>
+    </div>
+    <div class="svc">
+      <article class="card rv">
+        <h3>Сайт-визитка</h3>
+        <p class="price"><small>от</small>5 000 ₽</p>
+        <p class="for">Одна страница: кто вы, что у вас есть, где вас найти и как написать.</p>
+        <ul>
+          <li><svg class="i"><use href="#i-chk"/></svg>Удобно открывается на телефоне</li>
+          <li><svg class="i"><use href="#i-chk"/></svg>Меню или прайс с ценами</li>
+          <li><svg class="i"><use href="#i-chk"/></svg>Кнопки «Позвонить», Telegram, WhatsApp, маршрут</li>
+          <li><svg class="i"><use href="#i-chk"/></svg>Публикация и ссылка, которую можно дать гостям</li>
+        </ul>
+        <a class="btn btn-acc tg-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg>Обсудить визитку</a>
+      </article>
+      <article class="card rv d2">
+        <h3>Лендинг</h3>
+        <p class="price"><small>от</small><span id="landing-price">6 500</span> ₽</p>
+        <p class="for">Страница под рекламу или новое предложение, которая ведёт к заявке.</p>
+        <ul>
+          <li><svg class="i"><use href="#i-chk"/></svg>Структура и тексты по вашим материалам</li>
+          <li><svg class="i"><use href="#i-chk"/></svg>Удобно открывается на телефоне</li>
+          <li><svg class="i"><use href="#i-chk"/></svg>Форма заявки и кнопки мессенджеров</li>
+          <li><svg class="i"><use href="#i-chk"/></svg>Подключение домена и публикация</li>
+        </ul>
+        <a class="btn btn-acc tg-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg>Обсудить лендинг</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-h rv"><div><span class="kick">Как работаю</span><h2>Три шага до сайта</h2></div></div>
+    <ol class="steps">
+      <li class="rv"><span class="n">01</span><h3>Знакомство и бриф</h3><p>Созваниваемся или переписываемся. Узнаю, чем вы занимаетесь и что должен делать сайт. Называю цену и срок.</p></li>
+      <li class="rv d2"><span class="n">02</span><h3>Делаю и показываю</h3><p>Собираю сайт по вашим фото, меню и текстам. Показываю ссылку, вношу правки.</p></li>
+      <li class="rv d3"><span class="n">03</span><h3>Сдаю и публикую</h3><p>Публикую сайт и отдаю ссылку и все доступы. Объясняю, как просить правки дальше.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Отзывы: блок скрыт атрибутом hidden. Когда появятся настоящие отзывы — замените текст и удалите hidden. -->
+<section class="sec" id="reviews" hidden style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-h"><div><span class="kick">Отзывы</span><h2>Что говорят клиенты</h2></div></div>
+    <div class="rev">
+      <blockquote><p>Текст отзыва</p><cite>Имя, заведение, город</cite></blockquote>
+      <blockquote><p>Текст отзыва</p><cite>Имя, заведение, город</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap rv">
+    <h2>Нужен сайт? <span>Напишите</span> — отвечу сегодня</h2>
+    <p>Расскажите в двух словах, чем вы занимаетесь, — подскажу, какой сайт подойдёт и сколько он будет стоить.</p>
+    <div class="cta-row">
+      <a class="btn btn-acc tg-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg>Написать в Telegram</a>
+      <a class="btn btn-out wa-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>Написать в WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <span>Андрей · Братск · работаю удалённо по всей России</span>
+    <nav aria-label="Связь">
+      <a class="tg-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg><span class="tg-nick">Telegram</span></a>
+      <a class="wa-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="fab hide tg-link" href="#" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg class="i"><use href="#i-tg"/></svg></a>
+
+<script>
+(function(){
+  var C=window.CONTACTS, tg="https://t.me/"+C.telegram;
+  document.querySelectorAll(".tg-link").forEach(function(a){a.href=tg});
+  document.querySelectorAll(".tg-nick").forEach(function(s){s.textContent="@"+C.telegram});
+  var wa=(C.whatsapp||"").replace(/\D/g,"");
+  document.querySelectorAll(".wa-link").forEach(function(a){
+    if(wa){a.href="https://wa.me/"+wa+"?text="+encodeURIComponent(C.waText)}else{a.remove()}
+  });
+  // если WhatsApp нет — Telegram в шапке становится главной кнопкой
+  if(!wa){document.querySelectorAll(".hdr-cta .tg-link").forEach(function(a){a.classList.replace("btn-out","btn-acc")})}
+
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // заголовок по словам
+  var h=document.getElementById("hero-h");
+  function split(node){
+    Array.prototype.slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){
+        var f=document.createDocumentFragment();
+        n.textContent.split(/([ \t\n]+)/).forEach(function(p){
+          if(!p)return;
+          if(/^[ \t\n]+$/.test(p)){f.appendChild(document.createTextNode(p))}
+          else{var s=document.createElement("span");s.className="w";s.textContent=p;f.appendChild(s)}
+        });
+        node.replaceChild(f,n);
+      }else if(n.nodeType===1){
+        if(n.classList.contains("acc")){n.classList.add("w")}else{split(n)}
+      }
+    });
+  }
+  split(h);
+  h.querySelectorAll(".w").forEach(function(w,i){w.style.transitionDelay=(i*0.07)+"s"});
+  requestAnimationFrame(function(){requestAnimationFrame(function(){h.classList.add("in")})});
+
+  // появление блоков
+  var els=document.querySelectorAll(".rv");
+  if(reduce||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")})}
+  else{
+    // показываем блок, когда он вошёл в экран или уже проскочил выше (быстрая прокрутка)
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:0});
+    els.forEach(function(e){io.observe(e)});
+  }
+
+  // бегущая строка стоит, когда её не видно
+  var mq=document.querySelector(".marq");
+  if(mq&&"IntersectionObserver" in window){new IntersectionObserver(function(es){mq.classList.toggle("off",!es[0].isIntersecting)}).observe(mq)}
+
+  // плавающая кнопка: прячется на первом экране и у финального блока (там свои кнопки)
+  var fab=document.querySelector(".fab"), hero=document.getElementById("top"), fin=document.getElementById("contact");
+  if(fab&&"IntersectionObserver" in window){
+    var vis={};
+    var fo=new IntersectionObserver(function(es){
+      es.forEach(function(e){vis[e.target.id]=e.isIntersecting});
+      fab.classList.toggle("hide",!!(vis.top||vis.contact));
+    });
+    fo.observe(hero); fo.observe(fin);
+  }
+})();
+</script>
+</body>
+</html>
